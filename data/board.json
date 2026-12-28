@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T18:29:28.621Z",
-  "rankingsAsOf": "2026-12-27",
+  "updatedAt": "2026-12-28T23:24:07.836Z",
+  "rankingsAsOf": "2026-12-28",
   "pricesAsOf": "2026-10-03",
-  "weekBaseline": "2026-12-21",
+  "weekBaseline": "2026-12-22",
   "format": "Dynasty · 1QB · 12 teams · full PPR",
   "priors": {
     "prizm-silver": 0.22,
@@ -25,8 +25,8 @@
       "draftYear": 2023,
       "draftRound": 1,
       "draftPick": 12,
-      "value": 11900,
-      "trend30": 435,
+      "value": 11899,
+      "trend30": 385,
       "posRank": 1,
       "rankDelta": 0,
       "inTop100": true,
@@ -87,8 +87,8 @@
       "draftYear": 2023,
       "draftRound": 1,
       "draftPick": 20,
-      "value": 10433,
-      "trend30": 107,
+      "value": 10434,
+      "trend30": 210,
       "posRank": 1,
       "rankDelta": 0,
       "inTop100": true,
@@ -142,44 +142,6 @@
     },
     {
       "rank": 3,
-      "name": "Ja'Marr Chase",
-      "pos": "WR",
-      "team": "CIN",
-      "age": 26.8,
-      "draftYear": 2021,
-      "draftRound": 1,
-      "draftPick": 5,
-      "value": 9055,
-      "trend30": -31,
-      "posRank": 2,
-      "rankDelta": 1,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "name": "Bijan Robinson",
       "pos": "RB",
       "team": "ATL",
@@ -187,10 +149,10 @@
       "draftYear": 2023,
       "draftRound": 1,
       "draftPick": 8,
-      "value": 9044,
-      "trend30": -543,
+      "value": 9068,
+      "trend30": -521,
       "posRank": 2,
-      "rankDelta": -1,
+      "rankDelta": 0,
       "inTop100": true,
       "cards": [
         {
@@ -241,6 +203,44 @@
       ]
     },
     {
+      "rank": 4,
+      "name": "Ja'Marr Chase",
+      "pos": "WR",
+      "team": "CIN",
+      "age": 26.8,
+      "draftYear": 2021,
+      "draftRound": 1,
+      "draftPick": 5,
+      "value": 9041,
+      "trend30": 42,
+      "posRank": 2,
+      "rankDelta": 0,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
       "rank": 5,
       "name": "CeeDee Lamb",
       "pos": "WR",
@@ -249,10 +249,10 @@
       "draftYear": 2020,
       "draftRound": 1,
       "draftPick": 17,
-      "value": 7204,
-      "trend30": 264,
+      "value": 7262,
+      "trend30": 333,
       "posRank": 3,
-      "rankDelta": 1,
+      "rankDelta": 0,
       "inTop100": true,
       "cards": [
         {
@@ -287,8 +287,8 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 13,
-      "value": 7052,
-      "trend30": 336,
+      "value": 7032,
+      "trend30": 337,
       "posRank": 1,
       "rankDelta": 1,
       "inTop100": true,
@@ -349,8 +349,8 @@
       "draftYear": 2022,
       "draftRound": 2,
       "draftPick": 9,
-      "value": 6732,
-      "trend30": 180,
+      "value": 6753,
+      "trend30": 252,
       "posRank": 3,
       "rankDelta": 1,
       "inTop100": true,
@@ -387,8 +387,8 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 6,
-      "value": 6596,
-      "trend30": 93,
+      "value": 6634,
+      "trend30": -68,
       "posRank": 4,
       "rankDelta": 2,
       "inTop100": true,
@@ -449,8 +449,8 @@
       "draftYear": 2020,
       "draftRound": 1,
       "draftPick": 22,
-      "value": 6460,
-      "trend30": 615,
+      "value": 6431,
+      "trend30": 624,
       "posRank": 5,
       "rankDelta": 0,
       "inTop100": true,
@@ -487,10 +487,10 @@
       "draftYear": 2021,
       "draftRound": 4,
       "draftPick": 7,
-      "value": 6368,
-      "trend30": -988,
+      "value": 6284,
+      "trend30": -1100,
       "posRank": 6,
-      "rankDelta": -5,
+      "rankDelta": -4,
       "inTop100": true,
       "cards": [
         {
@@ -518,44 +518,6 @@
     },
     {
       "rank": 11,
-      "name": "Trey McBride",
-      "pos": "TE",
-      "team": "ARI",
-      "age": 27.1,
-      "draftYear": 2022,
-      "draftRound": 2,
-      "draftPick": 23,
-      "value": 6286,
-      "trend30": 623,
-      "posRank": 2,
-      "rankDelta": 1,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 12,
       "name": "Puka Nacua",
       "pos": "WR",
       "team": "LAR",
@@ -563,10 +525,10 @@
       "draftYear": 2023,
       "draftRound": 5,
       "draftPick": 42,
-      "value": 6188,
-      "trend30": -129,
+      "value": 6263,
+      "trend30": -38,
       "posRank": 7,
-      "rankDelta": -1,
+      "rankDelta": 0,
       "inTop100": true,
       "cards": [
         {
@@ -617,6 +579,44 @@
       ]
     },
     {
+      "rank": 12,
+      "name": "Trey McBride",
+      "pos": "TE",
+      "team": "ARI",
+      "age": 27.1,
+      "draftYear": 2022,
+      "draftRound": 2,
+      "draftPick": 23,
+      "value": 6220,
+      "trend30": 644,
+      "posRank": 2,
+      "rankDelta": 0,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
       "rank": 13,
       "name": "Ashton Jeanty",
       "pos": "RB",
@@ -625,8 +625,8 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 6,
-      "value": 5945,
-      "trend30": 602,
+      "value": 5960,
+      "trend30": 580,
       "posRank": 4,
       "rankDelta": 1,
       "inTop100": true,
@@ -687,8 +687,8 @@
       "draftYear": 2022,
       "draftRound": 2,
       "draftPick": 31,
-      "value": 5794,
-      "trend30": 63,
+      "value": 5805,
+      "trend30": 75,
       "posRank": 5,
       "rankDelta": -1,
       "inTop100": true,
@@ -725,8 +725,8 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 23,
-      "value": 5593,
-      "trend30": 739,
+      "value": 5612,
+      "trend30": 803,
       "posRank": 8,
       "rankDelta": 0,
       "inTop100": true,
@@ -775,10 +775,10 @@
       "draftYear": 2026,
       "draftRound": 1,
       "draftPick": 3,
-      "value": 5460,
-      "trend30": -24,
+      "value": 5463,
+      "trend30": -85,
       "posRank": 6,
-      "rankDelta": 1,
+      "rankDelta": 0,
       "inTop100": true,
       "cards": [
         {
@@ -806,44 +806,6 @@
     },
     {
       "rank": 17,
-      "name": "Josh Allen",
-      "pos": "QB",
-      "team": "BUF",
-      "age": 30.6,
-      "draftYear": 2018,
-      "draftRound": 1,
-      "draftPick": 7,
-      "value": 5063,
-      "trend30": -141,
-      "posRank": 1,
-      "rankDelta": 3,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 18,
       "name": "Tetairoa McMillan",
       "pos": "WR",
       "team": "CAR",
@@ -851,8 +813,8 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 8,
-      "value": 5057,
-      "trend30": 783,
+      "value": 5180,
+      "trend30": 860,
       "posRank": 9,
       "rankDelta": 5,
       "inTop100": true,
@@ -905,6 +867,44 @@
       ]
     },
     {
+      "rank": 18,
+      "name": "Josh Allen",
+      "pos": "QB",
+      "team": "BUF",
+      "age": 30.6,
+      "draftYear": 2018,
+      "draftRound": 1,
+      "draftPick": 7,
+      "value": 5109,
+      "trend30": -112,
+      "posRank": 1,
+      "rankDelta": 2,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
       "rank": 19,
       "name": "Carnell Tate",
       "pos": "WR",
@@ -913,10 +913,10 @@
       "draftYear": 2026,
       "draftRound": 1,
       "draftPick": 4,
-      "value": 4966,
-      "trend30": 1476,
+      "value": 4980,
+      "trend30": 1450,
       "posRank": 10,
-      "rankDelta": -1,
+      "rankDelta": -2,
       "inTop100": true,
       "cards": [
         {
@@ -944,17 +944,17 @@
     },
     {
       "rank": 20,
-      "name": "Christian McCaffrey",
+      "name": "Chuba Hubbard",
       "pos": "RB",
-      "team": "SF",
-      "age": 30.6,
-      "draftYear": 2017,
-      "draftRound": 1,
-      "draftPick": 8,
-      "value": 4904,
-      "trend30": 58,
+      "team": "CAR",
+      "age": 27.6,
+      "draftYear": 2021,
+      "draftRound": 4,
+      "draftPick": 21,
+      "value": 4929,
+      "trend30": 1077,
       "posRank": 7,
-      "rankDelta": 1,
+      "rankDelta": 3,
       "inTop100": true,
       "cards": [
         {
@@ -982,17 +982,17 @@
     },
     {
       "rank": 21,
-      "name": "Chuba Hubbard",
+      "name": "Christian McCaffrey",
       "pos": "RB",
-      "team": "CAR",
-      "age": 27.6,
-      "draftYear": 2021,
-      "draftRound": 4,
-      "draftPick": 21,
-      "value": 4873,
-      "trend30": 1052,
+      "team": "SF",
+      "age": 30.6,
+      "draftYear": 2017,
+      "draftRound": 1,
+      "draftPick": 8,
+      "value": 4802,
+      "trend30": 13,
       "posRank": 8,
-      "rankDelta": 5,
+      "rankDelta": 0,
       "inTop100": true,
       "cards": [
         {
@@ -1027,10 +1027,10 @@
       "draftYear": 2022,
       "draftRound": 1,
       "draftPick": 8,
-      "value": 4739,
-      "trend30": 111,
+      "value": 4694,
+      "trend30": -62,
       "posRank": 11,
-      "rankDelta": -6,
+      "rankDelta": -4,
       "inTop100": true,
       "cards": [
         {
@@ -1065,10 +1065,10 @@
       "draftYear": 2022,
       "draftRound": 1,
       "draftPick": 11,
-      "value": 4708,
-      "trend30": 290,
+      "value": 4665,
+      "trend30": 238,
       "posRank": 12,
-      "rankDelta": 4,
+      "rankDelta": 2,
       "inTop100": true,
       "cards": [
         {
@@ -1103,8 +1103,8 @@
       "draftYear": 2020,
       "draftRound": 2,
       "draftPick": 9,
-      "value": 4696,
-      "trend30": 399,
+      "value": 4657,
+      "trend30": 446,
       "posRank": 9,
       "rankDelta": -5,
       "inTop100": true,
@@ -1134,6 +1134,44 @@
     },
     {
       "rank": 25,
+      "name": "Parker Washington",
+      "pos": "WR",
+      "team": "JAX",
+      "age": 24.8,
+      "draftYear": 2023,
+      "draftRound": 6,
+      "draftPick": 8,
+      "value": 4539,
+      "trend30": 23,
+      "posRank": 13,
+      "rankDelta": 5,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "missing",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "missing",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "missing",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 26,
       "name": "Christian Watson",
       "pos": "WR",
       "team": "GB",
@@ -1141,10 +1179,10 @@
       "draftYear": 2022,
       "draftRound": 2,
       "draftPick": 2,
-      "value": 4514,
-      "trend30": 195,
-      "posRank": 13,
-      "rankDelta": -1,
+      "value": 4499,
+      "trend30": 259,
+      "posRank": 14,
+      "rankDelta": -2,
       "inTop100": true,
       "cards": [
         {
@@ -1171,7 +1209,7 @@
       ]
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "Zay Flowers",
       "pos": "WR",
       "team": "BAL",
@@ -1179,10 +1217,10 @@
       "draftYear": 2023,
       "draftRound": 1,
       "draftPick": 22,
-      "value": 4490,
-      "trend30": 297,
-      "posRank": 14,
-      "rankDelta": -4,
+      "value": 4494,
+      "trend30": 161,
+      "posRank": 15,
+      "rankDelta": -1,
       "inTop100": true,
       "cards": [
         {
@@ -1221,83 +1259,7 @@
       ]
     },
     {
-      "rank": 27,
-      "name": "Parker Washington",
-      "pos": "WR",
-      "team": "JAX",
-      "age": 24.8,
-      "draftYear": 2023,
-      "draftRound": 6,
-      "draftPick": 8,
-      "value": 4430,
-      "trend30": -138,
-      "posRank": 15,
-      "rankDelta": 2,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "missing",
-          "comp": null
-        }
-      ]
-    },
-    {
       "rank": 28,
-      "name": "Tee Higgins",
-      "pos": "WR",
-      "team": "CIN",
-      "age": 28,
-      "draftYear": 2020,
-      "draftRound": 2,
-      "draftPick": 1,
-      "value": 4314,
-      "trend30": 42,
-      "posRank": 16,
-      "rankDelta": 2,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 29,
       "name": "De'Von Achane",
       "pos": "RB",
       "team": "MIA",
@@ -1305,10 +1267,10 @@
       "draftYear": 2023,
       "draftRound": 3,
       "draftPick": 21,
-      "value": 4274,
-      "trend30": -28,
+      "value": 4231,
+      "trend30": -170,
       "posRank": 10,
-      "rankDelta": -4,
+      "rankDelta": -1,
       "inTop100": true,
       "cards": [
         {
@@ -1330,6 +1292,44 @@
           "label": "Contenders Auto",
           "blurb": "Optic silver autograph",
           "status": "missing",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "name": "Tee Higgins",
+      "pos": "WR",
+      "team": "CIN",
+      "age": 28,
+      "draftYear": 2020,
+      "draftRound": 2,
+      "draftPick": 1,
+      "value": 4223,
+      "trend30": 55,
+      "posRank": 16,
+      "rankDelta": -1,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
           "comp": null
         }
       ]
@@ -1343,10 +1343,10 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 1,
-      "value": 4166,
-      "trend30": 220,
+      "value": 4165,
+      "trend30": 215,
       "posRank": 2,
-      "rankDelta": -2,
+      "rankDelta": -1,
       "inTop100": true,
       "cards": [
         {
@@ -1405,10 +1405,10 @@
       "draftYear": 2025,
       "draftRound": 4,
       "draftPick": 2,
-      "value": 4117,
-      "trend30": 318,
+      "value": 4128,
+      "trend30": 474,
       "posRank": 11,
-      "rankDelta": 4,
+      "rankDelta": 6,
       "inTop100": true,
       "cards": [
         {
@@ -1436,82 +1436,6 @@
     },
     {
       "rank": 32,
-      "name": "Jonah Coleman",
-      "pos": "RB",
-      "team": "DEN",
-      "age": 23.4,
-      "draftYear": 2026,
-      "draftRound": 4,
-      "draftPick": 8,
-      "value": 4070,
-      "trend30": -214,
-      "posRank": 12,
-      "rankDelta": 0,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "unreleased",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 33,
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "team": "CIN",
-      "age": 30.1,
-      "draftYear": 2020,
-      "draftRound": 1,
-      "draftPick": 1,
-      "value": 4005,
-      "trend30": -312,
-      "posRank": 3,
-      "rankDelta": -2,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 34,
       "name": "George Pickens",
       "pos": "WR",
       "team": "DAL",
@@ -1519,10 +1443,86 @@
       "draftYear": 2022,
       "draftRound": 2,
       "draftPick": 20,
-      "value": 3992,
-      "trend30": -559,
+      "value": 4120,
+      "trend30": -264,
       "posRank": 17,
-      "rankDelta": 0,
+      "rankDelta": 2,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "name": "Jonah Coleman",
+      "pos": "RB",
+      "team": "DEN",
+      "age": 23.4,
+      "draftYear": 2026,
+      "draftRound": 4,
+      "draftPick": 8,
+      "value": 4032,
+      "trend30": -90,
+      "posRank": 12,
+      "rankDelta": -1,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "unreleased",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "team": "CIN",
+      "age": 30.1,
+      "draftYear": 2020,
+      "draftRound": 1,
+      "draftPick": 1,
+      "value": 4019,
+      "trend30": -293,
+      "posRank": 3,
+      "rankDelta": -3,
       "inTop100": true,
       "cards": [
         {
@@ -1557,10 +1557,10 @@
       "draftYear": 2025,
       "draftRound": 3,
       "draftPick": 3,
-      "value": 3807,
-      "trend30": 652,
+      "value": 3818,
+      "trend30": 679,
       "posRank": 3,
-      "rankDelta": 8,
+      "rankDelta": 6,
       "inTop100": true,
       "cards": [
         {
@@ -1596,9 +1596,9 @@
       "draftRound": 3,
       "draftPick": 19,
       "value": 3784,
-      "trend30": 809,
+      "trend30": 846,
       "posRank": 13,
-      "rankDelta": 10,
+      "rankDelta": 9,
       "inTop100": true,
       "cards": [
         {
@@ -1626,44 +1626,6 @@
     },
     {
       "rank": 37,
-      "name": "Garrett Wilson",
-      "pos": "WR",
-      "team": "NYJ",
-      "age": 26.4,
-      "draftYear": 2022,
-      "draftRound": 1,
-      "draftPick": 10,
-      "value": 3750,
-      "trend30": -29,
-      "posRank": 18,
-      "rankDelta": 3,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 38,
       "name": "Luther Burden III",
       "pos": "WR",
       "team": "CHI",
@@ -1671,9 +1633,9 @@
       "draftYear": 2025,
       "draftRound": 2,
       "draftPick": 7,
-      "value": 3741,
-      "trend30": -453,
-      "posRank": 19,
+      "value": 3762,
+      "trend30": -290,
+      "posRank": 18,
       "rankDelta": 1,
       "inTop100": true,
       "cards": [
@@ -1713,45 +1675,7 @@
       ]
     },
     {
-      "rank": 39,
-      "name": "Brock Purdy",
-      "pos": "QB",
-      "team": "SF",
-      "age": 27,
-      "draftYear": 2022,
-      "draftRound": 7,
-      "draftPick": 41,
-      "value": 3713,
-      "trend30": 291,
-      "posRank": 4,
-      "rankDelta": -3,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 40,
+      "rank": 38,
       "name": "Javonte Williams",
       "pos": "RB",
       "team": "DAL",
@@ -1759,10 +1683,10 @@
       "draftYear": 2021,
       "draftRound": 2,
       "draftPick": 3,
-      "value": 3708,
-      "trend30": -140,
+      "value": 3743,
+      "trend30": -116,
       "posRank": 14,
-      "rankDelta": -2,
+      "rankDelta": 1,
       "inTop100": true,
       "cards": [
         {
@@ -1789,7 +1713,7 @@
       ]
     },
     {
-      "rank": 41,
+      "rank": 39,
       "name": "Omarion Hampton",
       "pos": "RB",
       "team": "LAC",
@@ -1797,8 +1721,8 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 22,
-      "value": 3684,
-      "trend30": 287,
+      "value": 3721,
+      "trend30": 480,
       "posRank": 15,
       "rankDelta": -4,
       "inTop100": true,
@@ -1851,6 +1775,82 @@
       ]
     },
     {
+      "rank": 40,
+      "name": "Garrett Wilson",
+      "pos": "WR",
+      "team": "NYJ",
+      "age": 26.4,
+      "draftYear": 2022,
+      "draftRound": 1,
+      "draftPick": 10,
+      "value": 3711,
+      "trend30": -22,
+      "posRank": 19,
+      "rankDelta": 0,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "team": "SF",
+      "age": 27,
+      "draftYear": 2022,
+      "draftRound": 7,
+      "draftPick": 41,
+      "value": 3704,
+      "trend30": 295,
+      "posRank": 4,
+      "rankDelta": -5,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
       "rank": 42,
       "name": "Nico Collins",
       "pos": "WR",
@@ -1859,8 +1859,8 @@
       "draftYear": 2021,
       "draftRound": 3,
       "draftPick": 25,
-      "value": 3654,
-      "trend30": -486,
+      "value": 3617,
+      "trend30": -536,
       "posRank": 20,
       "rankDelta": -9,
       "inTop100": true,
@@ -1897,10 +1897,10 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 9,
-      "value": 3545,
-      "trend30": 860,
+      "value": 3541,
+      "trend30": 849,
       "posRank": 21,
-      "rankDelta": -2,
+      "rankDelta": 0,
       "inTop100": true,
       "cards": [
         {
@@ -1959,8 +1959,8 @@
       "draftYear": 2022,
       "draftRound": 4,
       "draftPick": 34,
-      "value": 3538,
-      "trend30": 241,
+      "value": 3524,
+      "trend30": 216,
       "posRank": 4,
       "rankDelta": 0,
       "inTop100": true,
@@ -1997,8 +1997,8 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 10,
-      "value": 3451,
-      "trend30": -232,
+      "value": 3467,
+      "trend30": -300,
       "posRank": 5,
       "rankDelta": -3,
       "inTop100": true,
@@ -2059,10 +2059,10 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 3,
-      "value": 3318,
-      "trend30": -132,
+      "value": 3353,
+      "trend30": -16,
       "posRank": 5,
-      "rankDelta": 1,
+      "rankDelta": 0,
       "inTop100": true,
       "cards": [
         {
@@ -2114,6 +2114,44 @@
     },
     {
       "rank": 47,
+      "name": "Jameson Williams",
+      "pos": "WR",
+      "team": "DET",
+      "age": 25.8,
+      "draftYear": 2022,
+      "draftRound": 1,
+      "draftPick": 12,
+      "value": 3257,
+      "trend30": 508,
+      "posRank": 22,
+      "rankDelta": 11,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 48,
       "name": "D'Andre Swift",
       "pos": "RB",
       "team": "CHI",
@@ -2121,8 +2159,8 @@
       "draftYear": 2020,
       "draftRound": 2,
       "draftPick": 3,
-      "value": 3163,
-      "trend30": -2,
+      "value": 3149,
+      "trend30": -103,
       "posRank": 16,
       "rankDelta": 3,
       "inTop100": true,
@@ -2151,7 +2189,7 @@
       ]
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "KC Concepcion Jr.",
       "pos": "WR",
       "team": "CLE",
@@ -2159,9 +2197,9 @@
       "draftYear": 2026,
       "draftRound": 1,
       "draftPick": 24,
-      "value": 3128,
-      "trend30": 454,
-      "posRank": 22,
+      "value": 3114,
+      "trend30": 509,
+      "posRank": 23,
       "rankDelta": 0,
       "inTop100": true,
       "cards": [
@@ -2189,77 +2227,39 @@
       ]
     },
     {
-      "rank": 49,
-      "name": "Jameson Williams",
-      "pos": "WR",
-      "team": "DET",
-      "age": 25.8,
-      "draftYear": 2022,
-      "draftRound": 1,
-      "draftPick": 12,
-      "value": 3094,
-      "trend30": 376,
-      "posRank": 23,
-      "rankDelta": 9,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
       "rank": 50,
-      "name": "Jordyn Tyson",
-      "pos": "WR",
-      "team": "NO",
-      "age": 22.4,
-      "draftYear": 2026,
+      "name": "Tyler Warren",
+      "pos": "TE",
+      "team": "IND",
+      "age": 24.6,
+      "draftYear": 2025,
       "draftRound": 1,
-      "draftPick": 8,
-      "value": 3064,
-      "trend30": -104,
-      "posRank": 24,
-      "rankDelta": 5,
+      "draftPick": 14,
+      "value": 3085,
+      "trend30": 235,
+      "posRank": 6,
+      "rankDelta": 0,
       "inTop100": true,
       "cards": [
         {
           "product": "prizm-silver",
           "label": "Prizm Silver",
           "blurb": "Rookie Silver Prizm",
-          "status": "unreleased",
+          "status": "missing",
           "comp": null
         },
         {
           "product": "optic-holo",
           "label": "Optic Holo",
           "blurb": "Holo Rated Rookie",
-          "status": "unreleased",
+          "status": "missing",
           "comp": null
         },
         {
           "product": "contenders-silver-auto",
           "label": "Contenders Auto",
           "blurb": "Optic silver autograph",
-          "status": "unreleased",
+          "status": "missing",
           "comp": null
         }
       ]
@@ -2273,10 +2273,10 @@
       "draftYear": 2021,
       "draftRound": 1,
       "draftPick": 10,
-      "value": 3052,
+      "value": 3071,
       "trend30": -35,
-      "posRank": 25,
-      "rankDelta": -2,
+      "posRank": 24,
+      "rankDelta": -4,
       "inTop100": true,
       "cards": [
         {
@@ -2304,82 +2304,44 @@
     },
     {
       "rank": 52,
-      "name": "Breece Hall",
-      "pos": "RB",
-      "team": "NYJ",
-      "age": 25.6,
-      "draftYear": 2022,
-      "draftRound": 2,
-      "draftPick": 4,
-      "value": 3029,
-      "trend30": -646,
-      "posRank": 17,
-      "rankDelta": -7,
+      "name": "Jordyn Tyson",
+      "pos": "WR",
+      "team": "NO",
+      "age": 22.4,
+      "draftYear": 2026,
+      "draftRound": 1,
+      "draftPick": 8,
+      "value": 3040,
+      "trend30": -75,
+      "posRank": 25,
+      "rankDelta": 3,
       "inTop100": true,
       "cards": [
         {
           "product": "prizm-silver",
           "label": "Prizm Silver",
           "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
+          "status": "unreleased",
           "comp": null
         },
         {
           "product": "optic-holo",
           "label": "Optic Holo",
           "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
+          "status": "unreleased",
           "comp": null
         },
         {
           "product": "contenders-silver-auto",
           "label": "Contenders Auto",
           "blurb": "Optic silver autograph",
-          "status": "out-of-book",
+          "status": "unreleased",
           "comp": null
         }
       ]
     },
     {
       "rank": 53,
-      "name": "Tyler Warren",
-      "pos": "TE",
-      "team": "IND",
-      "age": 24.6,
-      "draftYear": 2025,
-      "draftRound": 1,
-      "draftPick": 14,
-      "value": 3023,
-      "trend30": 171,
-      "posRank": 6,
-      "rankDelta": -2,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "missing",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 54,
       "name": "Trevor Lawrence",
       "pos": "QB",
       "team": "JAX",
@@ -2387,10 +2349,48 @@
       "draftYear": 2021,
       "draftRound": 1,
       "draftPick": 1,
-      "value": 2996,
-      "trend30": -401,
+      "value": 3032,
+      "trend30": -292,
       "posRank": 6,
-      "rankDelta": 5,
+      "rankDelta": 6,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "name": "Breece Hall",
+      "pos": "RB",
+      "team": "NYJ",
+      "age": 25.6,
+      "draftYear": 2022,
+      "draftRound": 2,
+      "draftPick": 4,
+      "value": 2988,
+      "trend30": -843,
+      "posRank": 17,
+      "rankDelta": -6,
       "inTop100": true,
       "cards": [
         {
@@ -2425,10 +2425,10 @@
       "draftYear": 2024,
       "draftRound": 2,
       "draftPick": 2,
-      "value": 2952,
-      "trend30": 377,
+      "value": 2985,
+      "trend30": 331,
       "posRank": 26,
-      "rankDelta": -1,
+      "rankDelta": 2,
       "inTop100": true,
       "cards": [
         {
@@ -2487,8 +2487,8 @@
       "draftYear": 2024,
       "draftRound": 4,
       "draftPick": 25,
-      "value": 2939,
-      "trend30": -1918,
+      "value": 2973,
+      "trend30": -2056,
       "posRank": 18,
       "rankDelta": 4,
       "inTop100": true,
@@ -2537,10 +2537,10 @@
       "draftYear": 2025,
       "draftRound": 2,
       "draftPick": 4,
-      "value": 2919,
-      "trend30": -119,
+      "value": 2939,
+      "trend30": -151,
       "posRank": 19,
-      "rankDelta": 5,
+      "rankDelta": 4,
       "inTop100": true,
       "cards": [
         {
@@ -2599,10 +2599,10 @@
       "draftYear": 2020,
       "draftRound": 1,
       "draftPick": 26,
-      "value": 2919,
-      "trend30": 128,
+      "value": 2905,
+      "trend30": 178,
       "posRank": 7,
-      "rankDelta": -1,
+      "rankDelta": -2,
       "inTop100": true,
       "cards": [
         {
@@ -2637,8 +2637,8 @@
       "draftYear": 2023,
       "draftRound": 2,
       "draftPick": 3,
-      "value": 2838,
-      "trend30": 101,
+      "value": 2829,
+      "trend30": 120,
       "posRank": 7,
       "rankDelta": 4,
       "inTop100": true,
@@ -2675,8 +2675,8 @@
       "draftYear": 2023,
       "draftRound": 5,
       "draftPick": 28,
-      "value": 2783,
-      "trend30": -408,
+      "value": 2743,
+      "trend30": -533,
       "posRank": 20,
       "rankDelta": -8,
       "inTop100": true,
@@ -2706,17 +2706,17 @@
     },
     {
       "rank": 61,
-      "name": "Lamar Jackson",
+      "name": "Patrick Mahomes",
       "pos": "QB",
-      "team": "BAL",
-      "age": 30,
-      "draftYear": 2018,
+      "team": "KC",
+      "age": 31.3,
+      "draftYear": 2017,
       "draftRound": 1,
-      "draftPick": 32,
-      "value": 2717,
-      "trend30": -22,
+      "draftPick": 10,
+      "value": 2718,
+      "trend30": -312,
       "posRank": 8,
-      "rankDelta": 6,
+      "rankDelta": -7,
       "inTop100": true,
       "cards": [
         {
@@ -2744,17 +2744,17 @@
     },
     {
       "rank": 62,
-      "name": "Patrick Mahomes",
+      "name": "Lamar Jackson",
       "pos": "QB",
-      "team": "KC",
-      "age": 31.3,
-      "draftYear": 2017,
+      "team": "BAL",
+      "age": 30,
+      "draftYear": 2018,
       "draftRound": 1,
-      "draftPick": 10,
-      "value": 2716,
-      "trend30": -341,
+      "draftPick": 32,
+      "value": 2715,
+      "trend30": -39,
       "posRank": 9,
-      "rankDelta": -6,
+      "rankDelta": 5,
       "inTop100": true,
       "cards": [
         {
@@ -2782,15 +2782,15 @@
     },
     {
       "rank": 63,
-      "name": "Josh Jacobs",
+      "name": "Tony Pollard",
       "pos": "RB",
-      "team": "GB",
-      "age": 28.9,
+      "team": "TEN",
+      "age": 29.7,
       "draftYear": 2019,
-      "draftRound": 1,
-      "draftPick": 24,
-      "value": 2702,
-      "trend30": 385,
+      "draftRound": 4,
+      "draftPick": 26,
+      "value": 2694,
+      "trend30": 442,
       "posRank": 21,
       "rankDelta": 8,
       "inTop100": true,
@@ -2820,17 +2820,17 @@
     },
     {
       "rank": 64,
-      "name": "Tony Pollard",
+      "name": "Josh Jacobs",
       "pos": "RB",
-      "team": "TEN",
-      "age": 29.7,
+      "team": "GB",
+      "age": 28.9,
       "draftYear": 2019,
-      "draftRound": 4,
-      "draftPick": 26,
-      "value": 2681,
-      "trend30": 379,
+      "draftRound": 1,
+      "draftPick": 24,
+      "value": 2694,
+      "trend30": 465,
       "posRank": 22,
-      "rankDelta": 6,
+      "rankDelta": 8,
       "inTop100": true,
       "cards": [
         {
@@ -2858,6 +2858,68 @@
     },
     {
       "rank": 65,
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "team": "NYG",
+      "age": 24.9,
+      "draftYear": 2025,
+      "draftRound": 4,
+      "draftPick": 3,
+      "value": 2669,
+      "trend30": -390,
+      "posRank": 23,
+      "rankDelta": 8,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "comp",
+          "comp": {
+            "year": 2025,
+            "set": "2025 Panini Prizm",
+            "parallel": "Silver",
+            "number": "363",
+            "raw": 7.92,
+            "psa9": 26.5,
+            "psa10": 119.75,
+            "gemRate": null,
+            "gems": null,
+            "pop": null,
+            "popAsOf": null
+          }
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "comp",
+          "comp": {
+            "year": 2025,
+            "set": "2025 Donruss Optic",
+            "parallel": "Holo",
+            "number": "228",
+            "raw": 3.41,
+            "psa9": 39.88,
+            "psa10": 125,
+            "gemRate": null,
+            "gems": null,
+            "pop": null,
+            "popAsOf": null
+          }
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "missing",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 66,
       "name": "Emeka Egbuka",
       "pos": "WR",
       "team": "TB",
@@ -2865,10 +2927,10 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 19,
-      "value": 2642,
-      "trend30": -155,
+      "value": 2652,
+      "trend30": -104,
       "posRank": 27,
-      "rankDelta": -4,
+      "rankDelta": -2,
       "inTop100": true,
       "cards": [
         {
@@ -2919,7 +2981,7 @@
       ]
     },
     {
-      "rank": 66,
+      "rank": 67,
       "name": "C.J. Stroud",
       "pos": "QB",
       "team": "HOU",
@@ -2927,8 +2989,8 @@
       "draftYear": 2023,
       "draftRound": 1,
       "draftPick": 2,
-      "value": 2627,
-      "trend30": -78,
+      "value": 2630,
+      "trend30": -92,
       "posRank": 10,
       "rankDelta": -2,
       "inTop100": true,
@@ -2981,68 +3043,6 @@
       ]
     },
     {
-      "rank": 67,
-      "name": "Cam Skattebo",
-      "pos": "RB",
-      "team": "NYG",
-      "age": 24.9,
-      "draftYear": 2025,
-      "draftRound": 4,
-      "draftPick": 3,
-      "value": 2618,
-      "trend30": -490,
-      "posRank": 23,
-      "rankDelta": 6,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "comp",
-          "comp": {
-            "year": 2025,
-            "set": "2025 Panini Prizm",
-            "parallel": "Silver",
-            "number": "363",
-            "raw": 7.92,
-            "psa9": 26.5,
-            "psa10": 119.75,
-            "gemRate": null,
-            "gems": null,
-            "pop": null,
-            "popAsOf": null
-          }
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "comp",
-          "comp": {
-            "year": 2025,
-            "set": "2025 Donruss Optic",
-            "parallel": "Holo",
-            "number": "228",
-            "raw": 3.41,
-            "psa9": 39.88,
-            "psa10": 125,
-            "gemRate": null,
-            "gems": null,
-            "pop": null,
-            "popAsOf": null
-          }
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "missing",
-          "comp": null
-        }
-      ]
-    },
-    {
       "rank": 68,
       "name": "Jayden Daniels",
       "pos": "QB",
@@ -3051,8 +3051,8 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 2,
-      "value": 2602,
-      "trend30": -541,
+      "value": 2613,
+      "trend30": -476,
       "posRank": 11,
       "rankDelta": 0,
       "inTop100": true,
@@ -3106,44 +3106,6 @@
     },
     {
       "rank": 69,
-      "name": "George Kittle",
-      "pos": "TE",
-      "team": "SF",
-      "age": 33.2,
-      "draftYear": 2017,
-      "draftRound": 5,
-      "draftPick": 2,
-      "value": 2584,
-      "trend30": 149,
-      "posRank": 8,
-      "rankDelta": -3,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 70,
       "name": "Zach Charbonnet",
       "pos": "RB",
       "team": "SEA",
@@ -3151,10 +3113,10 @@
       "draftYear": 2023,
       "draftRound": 2,
       "draftPick": 21,
-      "value": 2583,
-      "trend30": 505,
+      "value": 2584,
+      "trend30": 444,
       "posRank": 24,
-      "rankDelta": -17,
+      "rankDelta": -16,
       "inTop100": true,
       "cards": [
         {
@@ -3181,7 +3143,7 @@
       ]
     },
     {
-      "rank": 71,
+      "rank": 70,
       "name": "Kyren Williams",
       "pos": "RB",
       "team": "LAR",
@@ -3189,10 +3151,48 @@
       "draftYear": 2022,
       "draftRound": 5,
       "draftPick": 21,
-      "value": 2574,
-      "trend30": -522,
+      "value": 2578,
+      "trend30": -476,
       "posRank": 25,
-      "rankDelta": -6,
+      "rankDelta": -8,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 71,
+      "name": "George Kittle",
+      "pos": "TE",
+      "team": "SF",
+      "age": 33.2,
+      "draftYear": 2017,
+      "draftRound": 5,
+      "draftPick": 2,
+      "value": 2534,
+      "trend30": 52,
+      "posRank": 8,
+      "rankDelta": -5,
       "inTop100": true,
       "cards": [
         {
@@ -3220,120 +3220,6 @@
     },
     {
       "rank": 72,
-      "name": "Jaylen Warren",
-      "pos": "RB",
-      "team": "PIT",
-      "age": 28.2,
-      "draftYear": null,
-      "draftRound": null,
-      "draftPick": null,
-      "value": 2488,
-      "trend30": -238,
-      "posRank": 26,
-      "rankDelta": -3,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 73,
-      "name": "Makai Lemon",
-      "pos": "WR",
-      "team": "PHI",
-      "age": 22.6,
-      "draftYear": 2026,
-      "draftRound": 1,
-      "draftPick": 20,
-      "value": 2464,
-      "trend30": 122,
-      "posRank": 28,
-      "rankDelta": 1,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "unreleased",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 74,
-      "name": "Saquon Barkley",
-      "pos": "RB",
-      "team": "PHI",
-      "age": 29.9,
-      "draftYear": 2018,
-      "draftRound": 1,
-      "draftPick": 2,
-      "value": 2391,
-      "trend30": -138,
-      "posRank": 27,
-      "rankDelta": -2,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 75,
       "name": "Pat Bryant",
       "pos": "WR",
       "team": "DEN",
@@ -3341,10 +3227,10 @@
       "draftYear": 2025,
       "draftRound": 3,
       "draftPick": 10,
-      "value": 2383,
-      "trend30": 1128,
-      "posRank": 29,
-      "rankDelta": 17,
+      "value": 2480,
+      "trend30": 1259,
+      "posRank": 28,
+      "rankDelta": 20,
       "inTop100": true,
       "cards": [
         {
@@ -3371,7 +3257,83 @@
       ]
     },
     {
-      "rank": 76,
+      "rank": 73,
+      "name": "Jaylen Warren",
+      "pos": "RB",
+      "team": "PIT",
+      "age": 28.2,
+      "draftYear": null,
+      "draftRound": null,
+      "draftPick": null,
+      "value": 2468,
+      "trend30": -163,
+      "posRank": 26,
+      "rankDelta": -4,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "name": "Makai Lemon",
+      "pos": "WR",
+      "team": "PHI",
+      "age": 22.6,
+      "draftYear": 2026,
+      "draftRound": 1,
+      "draftPick": 20,
+      "value": 2441,
+      "trend30": 88,
+      "posRank": 29,
+      "rankDelta": 0,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "unreleased",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 75,
       "name": "Dak Prescott",
       "pos": "QB",
       "team": "DAL",
@@ -3379,8 +3341,8 @@
       "draftYear": 2016,
       "draftRound": 4,
       "draftPick": 37,
-      "value": 2367,
-      "trend30": -18,
+      "value": 2399,
+      "trend30": 64,
       "posRank": 12,
       "rankDelta": 0,
       "inTop100": true,
@@ -3409,7 +3371,83 @@
       ]
     },
     {
+      "rank": 76,
+      "name": "Rhamondre Stevenson",
+      "pos": "RB",
+      "team": "NE",
+      "age": 28.9,
+      "draftYear": 2021,
+      "draftRound": 4,
+      "draftPick": 15,
+      "value": 2398,
+      "trend30": 571,
+      "posRank": 27,
+      "rankDelta": 18,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
       "rank": 77,
+      "name": "Jadarian Price",
+      "pos": "RB",
+      "team": "SEA",
+      "age": 23.2,
+      "draftYear": 2026,
+      "draftRound": 1,
+      "draftPick": 32,
+      "value": 2396,
+      "trend30": -189,
+      "posRank": 28,
+      "rankDelta": 2,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "unreleased",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 78,
       "name": "Fernando Mendoza",
       "pos": "QB",
       "team": "LV",
@@ -3417,8 +3455,8 @@
       "draftYear": 2026,
       "draftRound": 1,
       "draftPick": 1,
-      "value": 2360,
-      "trend30": -17,
+      "value": 2353,
+      "trend30": -49,
       "posRank": 13,
       "rankDelta": -2,
       "inTop100": true,
@@ -3447,44 +3485,6 @@
       ]
     },
     {
-      "rank": 78,
-      "name": "Rhamondre Stevenson",
-      "pos": "RB",
-      "team": "NE",
-      "age": 28.9,
-      "draftYear": 2021,
-      "draftRound": 4,
-      "draftPick": 15,
-      "value": 2356,
-      "trend30": 536,
-      "posRank": 28,
-      "rankDelta": 20,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
       "rank": 79,
       "name": "Cam Ward",
       "pos": "QB",
@@ -3493,8 +3493,8 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 1,
-      "value": 2332,
-      "trend30": 745,
+      "value": 2345,
+      "trend30": 710,
       "posRank": 14,
       "rankDelta": -1,
       "inTop100": true,
@@ -3548,120 +3548,44 @@
     },
     {
       "rank": 80,
-      "name": "Jadarian Price",
+      "name": "Saquon Barkley",
       "pos": "RB",
-      "team": "SEA",
-      "age": 23.2,
-      "draftYear": 2026,
+      "team": "PHI",
+      "age": 29.9,
+      "draftYear": 2018,
       "draftRound": 1,
-      "draftPick": 32,
-      "value": 2310,
-      "trend30": -258,
+      "draftPick": 2,
+      "value": 2344,
+      "trend30": -142,
       "posRank": 29,
-      "rankDelta": 0,
+      "rankDelta": -10,
       "inTop100": true,
       "cards": [
         {
           "product": "prizm-silver",
           "label": "Prizm Silver",
           "blurb": "Rookie Silver Prizm",
-          "status": "unreleased",
+          "status": "out-of-book",
           "comp": null
         },
         {
           "product": "optic-holo",
           "label": "Optic Holo",
           "blurb": "Holo Rated Rookie",
-          "status": "unreleased",
+          "status": "out-of-book",
           "comp": null
         },
         {
           "product": "contenders-silver-auto",
           "label": "Contenders Auto",
           "blurb": "Optic silver autograph",
-          "status": "unreleased",
+          "status": "out-of-book",
           "comp": null
         }
       ]
     },
     {
       "rank": 81,
-      "name": "Denzel Boston",
-      "pos": "WR",
-      "team": "CLE",
-      "age": 23.1,
-      "draftYear": 2026,
-      "draftRound": 2,
-      "draftPick": 7,
-      "value": 2295,
-      "trend30": -93,
-      "posRank": 30,
-      "rankDelta": -4,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "unreleased",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 82,
-      "name": "Travis Etienne Jr.",
-      "pos": "RB",
-      "team": "NO",
-      "age": 27.9,
-      "draftYear": 2021,
-      "draftRound": 1,
-      "draftPick": 25,
-      "value": 2293,
-      "trend30": 250,
-      "posRank": 30,
-      "rankDelta": 3,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 83,
       "name": "DJ Moore",
       "pos": "WR",
       "team": "BUF",
@@ -3669,9 +3593,9 @@
       "draftYear": 2018,
       "draftRound": 1,
       "draftPick": 24,
-      "value": 2286,
-      "trend30": 31,
-      "posRank": 31,
+      "value": 2279,
+      "trend30": 88,
+      "posRank": 30,
       "rankDelta": 7,
       "inTop100": true,
       "cards": [
@@ -3699,7 +3623,45 @@
       ]
     },
     {
-      "rank": 84,
+      "rank": 82,
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "team": "CLE",
+      "age": 23.1,
+      "draftYear": 2026,
+      "draftRound": 2,
+      "draftPick": 7,
+      "value": 2275,
+      "trend30": -56,
+      "posRank": 31,
+      "rankDelta": -5,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "unreleased",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 83,
       "name": "Braelon Allen",
       "pos": "RB",
       "team": "NYJ",
@@ -3707,10 +3669,10 @@
       "draftYear": 2024,
       "draftRound": 4,
       "draftPick": 34,
-      "value": 2219,
-      "trend30": 243,
-      "posRank": 31,
-      "rankDelta": 12,
+      "value": 2230,
+      "trend30": 184,
+      "posRank": 30,
+      "rankDelta": 13,
       "inTop100": true,
       "cards": [
         {
@@ -3737,6 +3699,44 @@
       ]
     },
     {
+      "rank": 84,
+      "name": "Travis Etienne Jr.",
+      "pos": "RB",
+      "team": "NO",
+      "age": 27.9,
+      "draftYear": 2021,
+      "draftRound": 1,
+      "draftPick": 25,
+      "value": 2222,
+      "trend30": 154,
+      "posRank": 31,
+      "rankDelta": 1,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
       "rank": 85,
       "name": "RJ Harvey",
       "pos": "RB",
@@ -3745,8 +3745,8 @@
       "draftYear": 2025,
       "draftRound": 2,
       "draftPick": 28,
-      "value": 2210,
-      "trend30": 521,
+      "value": 2199,
+      "trend30": 508,
       "posRank": 32,
       "rankDelta": 4,
       "inTop100": true,
@@ -3783,10 +3783,10 @@
       "draftYear": 2016,
       "draftRound": 2,
       "draftPick": 14,
-      "value": 2197,
-      "trend30": -527,
+      "value": 2198,
+      "trend30": -668,
       "posRank": 33,
-      "rankDelta": -7,
+      "rankDelta": -5,
       "inTop100": true,
       "cards": [
         {
@@ -3814,94 +3814,6 @@
     },
     {
       "rank": 87,
-      "name": "Kyle Monangai",
-      "pos": "RB",
-      "team": "CHI",
-      "age": 24.6,
-      "draftYear": 2025,
-      "draftRound": 7,
-      "draftPick": 17,
-      "value": 2187,
-      "trend30": 198,
-      "posRank": 34,
-      "rankDelta": -5,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "comp",
-          "comp": {
-            "year": 2025,
-            "set": "2025 Panini Prizm",
-            "parallel": "Silver",
-            "number": "348",
-            "raw": 3.4,
-            "psa9": 25,
-            "psa10": 70,
-            "gemRate": null,
-            "gems": null,
-            "pop": null,
-            "popAsOf": null
-          }
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "missing",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 88,
-      "name": "Omar Cooper Jr.",
-      "pos": "WR",
-      "team": "NYJ",
-      "age": 23.1,
-      "draftYear": 2026,
-      "draftRound": 1,
-      "draftPick": 30,
-      "value": 2180,
-      "trend30": 75,
-      "posRank": 32,
-      "rankDelta": 0,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "unreleased",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 89,
       "name": "TreVeyon Henderson",
       "pos": "RB",
       "team": "NE",
@@ -3909,10 +3821,10 @@
       "draftYear": 2025,
       "draftRound": 2,
       "draftPick": 6,
-      "value": 2174,
-      "trend30": 198,
-      "posRank": 35,
-      "rankDelta": 4,
+      "value": 2186,
+      "trend30": 244,
+      "posRank": 34,
+      "rankDelta": 3,
       "inTop100": true,
       "cards": [
         {
@@ -3951,7 +3863,171 @@
       ]
     },
     {
+      "rank": 88,
+      "name": "Omar Cooper Jr.",
+      "pos": "WR",
+      "team": "NYJ",
+      "age": 23.1,
+      "draftYear": 2026,
+      "draftRound": 1,
+      "draftPick": 30,
+      "value": 2163,
+      "trend30": 34,
+      "posRank": 32,
+      "rankDelta": 3,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "unreleased",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "unreleased",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "team": "CHI",
+      "age": 24.6,
+      "draftYear": 2025,
+      "draftRound": 7,
+      "draftPick": 17,
+      "value": 2159,
+      "trend30": 175,
+      "posRank": 35,
+      "rankDelta": -7,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "comp",
+          "comp": {
+            "year": 2025,
+            "set": "2025 Panini Prizm",
+            "parallel": "Silver",
+            "number": "348",
+            "raw": 3.4,
+            "psa9": 25,
+            "psa10": 70,
+            "gemRate": null,
+            "gems": null,
+            "pop": null,
+            "popAsOf": null
+          }
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "missing",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "missing",
+          "comp": null
+        }
+      ]
+    },
+    {
       "rank": 90,
+      "name": "Tucker Kraft",
+      "pos": "TE",
+      "team": "GB",
+      "age": 26.2,
+      "draftYear": 2023,
+      "draftRound": 3,
+      "draftPick": 15,
+      "value": 2151,
+      "trend30": -255,
+      "posRank": 9,
+      "rankDelta": -6,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "missing",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "missing",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "missing",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 91,
+      "name": "Jared Goff",
+      "pos": "QB",
+      "team": "DET",
+      "age": 32.2,
+      "draftYear": 2016,
+      "draftRound": 1,
+      "draftPick": 1,
+      "value": 2151,
+      "trend30": 87,
+      "posRank": 15,
+      "rankDelta": 2,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 92,
       "name": "Bryce Young",
       "pos": "QB",
       "team": "CAR",
@@ -3959,10 +4035,10 @@
       "draftYear": 2023,
       "draftRound": 1,
       "draftPick": 1,
-      "value": 2167,
-      "trend30": 383,
-      "posRank": 15,
-      "rankDelta": -3,
+      "value": 2136,
+      "trend30": 387,
+      "posRank": 16,
+      "rankDelta": -6,
       "inTop100": true,
       "cards": [
         {
@@ -4013,45 +4089,7 @@
       ]
     },
     {
-      "rank": 91,
-      "name": "Emmett Johnson",
-      "pos": "RB",
-      "team": "KC",
-      "age": 23.2,
-      "draftYear": 2026,
-      "draftRound": 5,
-      "draftPick": 21,
-      "value": 2142,
-      "trend30": -860,
-      "posRank": 36,
-      "rankDelta": -8,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "unreleased",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "unreleased",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 92,
+      "rank": 93,
       "name": "Justin Herbert",
       "pos": "QB",
       "team": "LAC",
@@ -4059,10 +4097,10 @@
       "draftYear": 2020,
       "draftRound": 1,
       "draftPick": 6,
-      "value": 2141,
-      "trend30": 404,
-      "posRank": 16,
-      "rankDelta": 3,
+      "value": 2125,
+      "trend30": 342,
+      "posRank": 17,
+      "rankDelta": 2,
       "inTop100": true,
       "cards": [
         {
@@ -4084,82 +4122,44 @@
           "label": "Contenders Auto",
           "blurb": "Optic silver autograph",
           "status": "out-of-book",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 93,
-      "name": "Tucker Kraft",
-      "pos": "TE",
-      "team": "GB",
-      "age": 26.2,
-      "draftYear": 2023,
-      "draftRound": 3,
-      "draftPick": 15,
-      "value": 2130,
-      "trend30": -407,
-      "posRank": 9,
-      "rankDelta": -7,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "missing",
           "comp": null
         }
       ]
     },
     {
       "rank": 94,
-      "name": "Jared Goff",
-      "pos": "QB",
-      "team": "DET",
-      "age": 32.2,
-      "draftYear": 2016,
-      "draftRound": 1,
-      "draftPick": 1,
-      "value": 2128,
-      "trend30": 45,
-      "posRank": 17,
-      "rankDelta": 0,
+      "name": "Emmett Johnson",
+      "pos": "RB",
+      "team": "KC",
+      "age": 23.2,
+      "draftYear": 2026,
+      "draftRound": 5,
+      "draftPick": 21,
+      "value": 2121,
+      "trend30": -834,
+      "posRank": 36,
+      "rankDelta": -14,
       "inTop100": true,
       "cards": [
         {
           "product": "prizm-silver",
           "label": "Prizm Silver",
           "blurb": "Rookie Silver Prizm",
-          "status": "out-of-book",
+          "status": "unreleased",
           "comp": null
         },
         {
           "product": "optic-holo",
           "label": "Optic Holo",
           "blurb": "Holo Rated Rookie",
-          "status": "out-of-book",
+          "status": "unreleased",
           "comp": null
         },
         {
           "product": "contenders-silver-auto",
           "label": "Contenders Auto",
           "blurb": "Optic silver autograph",
-          "status": "out-of-book",
+          "status": "unreleased",
           "comp": null
         }
       ]
@@ -4173,10 +4173,10 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 4,
-      "value": 2093,
-      "trend30": 391,
+      "value": 2119,
+      "trend30": 455,
       "posRank": 33,
-      "rankDelta": 6,
+      "rankDelta": 5,
       "inTop100": true,
       "cards": [
         {
@@ -4223,10 +4223,10 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 25,
-      "value": 2086,
-      "trend30": 31,
+      "value": 2102,
+      "trend30": 11,
       "posRank": 18,
-      "rankDelta": 1,
+      "rankDelta": 2,
       "inTop100": true,
       "cards": [
         {
@@ -4285,10 +4285,10 @@
       "draftYear": null,
       "draftRound": null,
       "draftPick": null,
-      "value": 2077,
-      "trend30": 334,
+      "value": 2075,
+      "trend30": 347,
       "posRank": 34,
-      "rankDelta": -13,
+      "rankDelta": -10,
       "inTop100": true,
       "cards": [
         {
@@ -4323,10 +4323,10 @@
       "draftYear": 2023,
       "draftRound": 2,
       "draftPick": 24,
-      "value": 2045,
-      "trend30": -527,
+      "value": 2012,
+      "trend30": -486,
       "posRank": 35,
-      "rankDelta": -17,
+      "rankDelta": -15,
       "inTop100": true,
       "cards": [
         {
@@ -4366,6 +4366,44 @@
     },
     {
       "rank": 99,
+      "name": "Sean Tucker",
+      "pos": "RB",
+      "team": "TB",
+      "age": 25.2,
+      "draftYear": null,
+      "draftRound": null,
+      "draftPick": null,
+      "value": 1982,
+      "trend30": 1877,
+      "posRank": 37,
+      "rankDelta": 15,
+      "inTop100": true,
+      "cards": [
+        {
+          "product": "prizm-silver",
+          "label": "Prizm Silver",
+          "blurb": "Rookie Silver Prizm",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "optic-holo",
+          "label": "Optic Holo",
+          "blurb": "Holo Rated Rookie",
+          "status": "out-of-book",
+          "comp": null
+        },
+        {
+          "product": "contenders-silver-auto",
+          "label": "Contenders Auto",
+          "blurb": "Optic silver autograph",
+          "status": "out-of-book",
+          "comp": null
+        }
+      ]
+    },
+    {
+      "rank": 100,
       "name": "Michael Wilson",
       "pos": "WR",
       "team": "ARI",
@@ -4373,8 +4411,8 @@
       "draftYear": 2023,
       "draftRound": 3,
       "draftPick": 31,
-      "value": 2001,
-      "trend30": -158,
+      "value": 1973,
+      "trend30": -98,
       "posRank": 36,
       "rankDelta": 1,
       "inTop100": true,
@@ -4403,45 +4441,7 @@
       ]
     },
     {
-      "rank": 100,
-      "name": "Josh Downs",
-      "pos": "WR",
-      "team": "KC",
-      "age": 25.4,
-      "draftYear": 2023,
-      "draftRound": 3,
-      "draftPick": 16,
-      "value": 1976,
-      "trend30": 10,
-      "posRank": 37,
-      "rankDelta": -9,
-      "inTop100": true,
-      "cards": [
-        {
-          "product": "prizm-silver",
-          "label": "Prizm Silver",
-          "blurb": "Rookie Silver Prizm",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "optic-holo",
-          "label": "Optic Holo",
-          "blurb": "Holo Rated Rookie",
-          "status": "missing",
-          "comp": null
-        },
-        {
-          "product": "contenders-silver-auto",
-          "label": "Contenders Auto",
-          "blurb": "Optic silver autograph",
-          "status": "missing",
-          "comp": null
-        }
-      ]
-    },
-    {
-      "rank": 109,
+      "rank": 108,
       "name": "Bo Nix",
       "pos": "QB",
       "team": "DEN",
@@ -4449,10 +4449,10 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 12,
-      "value": 1799,
-      "trend30": -139,
+      "value": 1801,
+      "trend30": -64,
       "posRank": 19,
-      "rankDelta": 1,
+      "rankDelta": 4,
       "inTop100": false,
       "cards": [
         {
@@ -4503,7 +4503,7 @@
       ]
     },
     {
-      "rank": 111,
+      "rank": 113,
       "name": "Dalton Kincaid",
       "pos": "TE",
       "team": "BUF",
@@ -4511,10 +4511,10 @@
       "draftYear": 2023,
       "draftRound": 1,
       "draftPick": 25,
-      "value": 1774,
-      "trend30": 24,
-      "posRank": 12,
-      "rankDelta": -8,
+      "value": 1779,
+      "trend30": -17,
+      "posRank": 13,
+      "rankDelta": -10,
       "inTop100": false,
       "cards": [
         {
@@ -4553,7 +4553,7 @@
       ]
     },
     {
-      "rank": 142,
+      "rank": 143,
       "name": "Tyler Shough",
       "pos": "QB",
       "team": "NO",
@@ -4561,10 +4561,10 @@
       "draftYear": 2025,
       "draftRound": 2,
       "draftPick": 8,
-      "value": 1337,
-      "trend30": -374,
+      "value": 1346,
+      "trend30": -359,
       "posRank": 21,
-      "rankDelta": 1,
+      "rankDelta": 0,
       "inTop100": false,
       "cards": [
         {
@@ -4615,7 +4615,7 @@
       ]
     },
     {
-      "rank": 156,
+      "rank": 161,
       "name": "Shedeur Sanders",
       "pos": "QB",
       "team": "CLE",
@@ -4623,10 +4623,10 @@
       "draftYear": 2025,
       "draftRound": 5,
       "draftPick": 6,
-      "value": 1229,
-      "trend30": 559,
+      "value": 1215,
+      "trend30": 587,
       "posRank": 24,
-      "rankDelta": -5,
+      "rankDelta": -10,
       "inTop100": false,
       "cards": [
         {
@@ -4677,7 +4677,7 @@
       ]
     },
     {
-      "rank": 180,
+      "rank": 175,
       "name": "J.J. McCarthy",
       "pos": "QB",
       "team": "NYG",
@@ -4685,10 +4685,10 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 10,
-      "value": 1091,
-      "trend30": -46,
+      "value": 1127,
+      "trend30": 9,
       "posRank": 26,
-      "rankDelta": -3,
+      "rankDelta": 3,
       "inTop100": false,
       "cards": [
         {
@@ -4739,7 +4739,7 @@
       ]
     },
     {
-      "rank": 181,
+      "rank": 183,
       "name": "Anthony Richardson Sr.",
       "pos": "QB",
       "team": "IND",
@@ -4747,10 +4747,10 @@
       "draftYear": 2023,
       "draftRound": 1,
       "draftPick": 4,
-      "value": 1089,
-      "trend30": 249,
+      "value": 1088,
+      "trend30": 278,
       "posRank": 27,
-      "rankDelta": -22,
+      "rankDelta": -27,
       "inTop100": false,
       "cards": [
         {
@@ -4789,7 +4789,7 @@
       ]
     },
     {
-      "rank": 196,
+      "rank": 189,
       "name": "Tyrone Tracy Jr.",
       "pos": "RB",
       "team": "NYG",
@@ -4797,10 +4797,10 @@
       "draftYear": 2024,
       "draftRound": 5,
       "draftPick": 31,
-      "value": 950,
-      "trend30": 551,
-      "posRank": 60,
-      "rankDelta": 11,
+      "value": 1021,
+      "trend30": 517,
+      "posRank": 58,
+      "rankDelta": 19,
       "inTop100": false,
       "cards": [
         {
@@ -4847,9 +4847,9 @@
       "draftYear": 2024,
       "draftRound": 2,
       "draftPick": 1,
-      "value": 807,
-      "trend30": -282,
-      "posRank": 85,
+      "value": 798,
+      "trend30": -278,
+      "posRank": 84,
       "rankDelta": -22,
       "inTop100": false,
       "cards": [
@@ -4889,7 +4889,7 @@
       ]
     },
     {
-      "rank": 212,
+      "rank": 210,
       "name": "Travis Hunter",
       "pos": "WR",
       "team": "JAX",
@@ -4897,10 +4897,10 @@
       "draftYear": 2025,
       "draftRound": 1,
       "draftPick": 2,
-      "value": 762,
-      "trend30": -24,
-      "posRank": 88,
-      "rankDelta": -23,
+      "value": 779,
+      "trend30": 58,
+      "posRank": 86,
+      "rankDelta": -9,
       "inTop100": false,
       "cards": [
         {
@@ -4951,7 +4951,7 @@
       ]
     },
     {
-      "rank": 215,
+      "rank": 220,
       "name": "Michael Penix Jr.",
       "pos": "QB",
       "team": "ATL",
@@ -4959,10 +4959,10 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 8,
-      "value": 727,
-      "trend30": -336,
-      "posRank": 33,
-      "rankDelta": 0,
+      "value": 697,
+      "trend30": -391,
+      "posRank": 35,
+      "rankDelta": -4,
       "inTop100": false,
       "cards": [
         {
@@ -5013,7 +5013,7 @@
       ]
     },
     {
-      "rank": 325,
+      "rank": 335,
       "name": "Xavier Legette",
       "pos": "WR",
       "team": "CAR",
@@ -5021,10 +5021,10 @@
       "draftYear": 2024,
       "draftRound": 1,
       "draftPick": 32,
-      "value": 125,
-      "trend30": -28,
-      "posRank": 129,
-      "rankDelta": 7,
+      "value": 107,
+      "trend30": 10,
+      "posRank": 131,
+      "rankDelta": 6,
       "inTop100": false,
       "cards": [
         {
